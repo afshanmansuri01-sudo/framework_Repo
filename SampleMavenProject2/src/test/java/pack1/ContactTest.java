@@ -13,7 +13,8 @@ public class ContactTest {
 		
 		@Test
 		public void modifyContactTest() {
-		System.out.println("execute modify contact");
+			System.out.println("modified contact");
+			System.out.println("execute modify contact");
 	}
 }
 
